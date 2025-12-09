@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>Noticias de Tecnología 2025</title>
+        <link>https://www.TechBros.com/rss</link>
+        <description>Las noticias más relevantes del mundo tecnológico.</description>
+        <language>es</language>
+        <pubDate>Wed, 12 Jul 2023 22:00:00 +0200</pubDate>
+        <lastBuildDate>Tue, 18 Feb 2025 07:00:00 +0200</lastBuildDate>
+    
+        <item>
+            <title>Día del hombre/mujer del tiempo y su tecnología</title>
+            <link>https://www.eitb.eus/es/television/videos/detalle/9688109/dia-mundial-del-hombre-o-mujer-del-tiempo-2025-como-ha-cambiado-eguraldia-de-etb-con-paso-de-anos/</link>
+            <description>¿Cómo ha cambiado la tecnología de l@s hombres/mujeres del tiempo?</description>
+            <pubDate>Mon, 17 Feb 2025 06:00:00 +0200</pubDate>
+            <guid>https://www.eitb.eus/es/television/videos/detalle/9688109/dia-mundial-del-hombre-o-mujer-del-tiempo-2025-como-ha-cambiado-eguraldia-de-etb-con-paso-de-anos/</guid>
+            <category>Tecnología</category>
+            <author>Samuel@walton.hotmail.com (Samuel Walton)</author>
+            <comments>https://www.eitb.eus/es/television/videos/detalle/9688109/dia-mundial-del-hombre-o-mujer-del-tiempo-2025-como-ha-cambiado-eguraldia-de-etb-con-paso-de-anos/comments</comments>
+            <source url="hhttps://www.noticias_fiables.com//technews"></source>
+        </item>
+
+        <item>
+            <title>Chat GPT analiza DeepSeek, una nueva IA</title>
+            <link>https://www.eitb.eus/es/radio/radio-euskadi/programas/boulevard/audios/detalle/9681409/audio-chat-gpt-analiza-deepseek-nueva-inteligencia-artificial/</link>
+            <description>DeepSeek es una nueva Inteligencia Artificial china, más barata, que consume menos energía y además gratuita. Hemos preguntado a Chat GPT a ver qué opina de esta herramienta controlada por China.</description>
+            <pubDate>Sun, 16 Feb 2025 13:00:00 +0200</pubDate>
+            <guid>https://www.eitb.eus/es/radio/radio-euskadi/programas/boulevard/audios/detalle/9681409/audio-chat-gpt-analiza-deepseek-nueva-inteligencia-artificial/</guid>
+            <category>Economy</category>
+            <author>Alvarito@gutierrez.hotmail.com (Alvarito Elena)</author>
+            <comments>https://www.eitb.eus/es/radio/radio-euskadi/programas/boulevard/audios/detalle/9681409/audio-chat-gpt-analiza-deepseek-nueva-inteligencia-artificial/comments/</comments>
+            <source url="hhttps://www.useful_news.com//tecnologia"></source>
+        </item>
+
+        <item>
+            <title>Sony dejará de producir discos Blu-Ray en febrero</title>
+            <link>https://www.eitb.eus/es/noticias/tecnologia/detalle/9679061/sony-dejara-de-producir-discos-bluray-en-febrero/</link>
+            <description>Según una encuesta de la Asociación de Industrias de Electrónica y Tecnología de la Información (JEITA, por sus siglas en inglés), el número de dispositivos de grabación y reproducción de Blu-Ray ha caído más de un 80 % desde 2011.</description>
+            <pubDate>Sat, 15 Feb 2025 12:00:00 +0200</pubDate>
+            <guid>https://www.eitb.eus/es/noticias/tecnologia/detalle/9679061/sony-dejara-de-producir-discos-bluray-en-febrero/</guid>
+            <category>Histórica</category>
+            <author>Marcos@munoz.hotmail.com (Marquitos Antonio)</author>
+            <comments>https://www.eitb.eus/es/noticias/tecnologia/detalle/9679061/sony-dejara-de-producir-discos-bluray-en-febrero/comments</comments>
+            <source url="hhttps://www.supernoticias.com//sobrenatural"></source>
+        </item>
+    </channel>
+</rss>
